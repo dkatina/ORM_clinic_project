@@ -25,14 +25,14 @@ today = datetime.strptime("2025-08-08", date_format)
 #Create the Appointment() (remind you'll need the pet id and the vet id)
 
 #Reschedule appointments
-#Show appointments with ids (Loop over current user pets, loop over pets appointments e.g nested loop)
+#Show appointments with ids (Loop over current user pets, loop over each pets appointments e.g nested loop)
 #Select an appointment by id
 #ask user for new date
 #convert date
 #update the appointment date
 
 #Complete appointments
-#Show appointments with ids (Loop over current user pets, loop over pets appointments e.g nested loop)
+#Show appointments with ids (Loop over current user pets, loop over each pets appointments e.g nested loop)
 #query the appointment by id
 #change appointment.status to 'complete"
 #print success message
